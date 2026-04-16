@@ -137,3 +137,10 @@ exactly because stable sort guarantees duplicates land adjacent).
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/csv-sort/
+- 📝 dev.to: https://dev.to/sendotltd/csv-sort-done-right-why-sort-t-is-a-trap-and-what-a-300-line-php-cli-does-instead-4b33
+<!-- /sen-publish:links -->
